@@ -1,4 +1,4 @@
-﻿﻿aiohappyeyeballs==2.6.2
+﻿aiohappyeyeballs==2.6.2
 aiohttp==3.14.1
 aiosignal==1.4.0
 altair==6.2.1
@@ -38,12 +38,15 @@ jsonpointer==3.1.1
 jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
 langchain==0.3.13
-langgraph-checkpoint==2.0.10
 langchain-community==0.3.13
 langchain-core==0.3.28
 langchain-groq==0.2.1
 langchain-huggingface==0.1.2
+
 langchain-text-splitters==0.3.4
+
+
+langsmith==0.1.147
 markdown-it-py==4.2.0
 MarkupSafe==3.0.3
 marshmallow==3.26.2
@@ -53,6 +56,7 @@ multidict==6.7.1
 mypy_extensions==1.1.0
 narwhals==2.22.1
 networkx==3.6.1
+numpy
 orjson==3.11.9
 ormsgpack==1.12.2
 packaging==24.2
@@ -94,7 +98,6 @@ threadpoolctl==3.6.0
 tokenizers==0.22.2
 toml==0.10.2
 torch==2.12.0
-torchvision
 tqdm==4.68.2
 transformers==5.12.0
 typer==0.25.1
